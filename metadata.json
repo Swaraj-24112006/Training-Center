@@ -1,0 +1,6 @@
+{
+  "name": "Gurukul SkillOps — Shopfloor Training & Skill Matrix",
+  "description": "End-to-end shopfloor manpower training center and automated I-L-O-U skill evaluation & matrix system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
